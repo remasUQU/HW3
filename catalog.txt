@@ -1,0 +1,6 @@
+Clean Code: Robert Martin: 9780132350884:5
+Design Patterns: Erich Gamma: 9780201633610:3
+Effective Java: Joshua Bloch: 9780134685991:4
+Head First Java: Kathy Sierra: 9780596009205:6
+Refactoring: Martin Fowler: 9780201485677:2
+The Pragmatic Programmer: Andrew Hunt: 9780201616224:4
